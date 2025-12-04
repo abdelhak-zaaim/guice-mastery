@@ -4,7 +4,7 @@ A multi-module, hands-on learning project that takes you from beginner → advan
 
 <!-- Badges: replace with your actual workflow/status badges -->
 <p align="left">
-  <a href="#"><img src="https://img.shields.io/badge/Java-17+-blue" alt="Java 17+" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Java-17+-blue" alt="Java 21+" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Maven-multi--module-orange" alt="Maven multi-module" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Guice-latest-success" alt="Guice latest" /></a>
   <a href="#"><img src="https://img.shields.io/badge/JUnit-5-brightgreen" alt="JUnit 5" /></a>
